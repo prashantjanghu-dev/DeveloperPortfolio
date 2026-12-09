@@ -20,10 +20,10 @@ This repository collects the work from all four labs of the semester: Linux, she
 
 ## Screenshots
 ### Backup script demo
-![Backup demo](Screenshots/backup_demo.png)
+
 
 ### GitHub profile
-![GitHub profile](Screenshots/github_profile.png)
+
 
 ### LinkedIn profile
-![LinkedIn profile](Screenshots/linkedin_profile.png)
+
