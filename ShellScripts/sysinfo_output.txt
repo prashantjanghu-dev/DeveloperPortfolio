@@ -1,0 +1,17 @@
+==================================================
+ Prashant Janghu | Roll No: 2601420024 | Wed Dec  9 13:08:47 UTC 2026
+==================================================
+
+--- CPU ---
+Model: AMD Ryzen AI 7 350 w/ Radeon 860M
+Cores: 16
+
+--- Memory ---
+Total: 11Gi   Used: 656Mi
+
+--- Top 3 Processes by CPU ---
+systemd+   CPU: 0.0%  MEM: 0.1%  CMD: /usr/lib/systemd/systemd-resolved
+syslog     CPU: 0.0%  MEM: 0.0%  CMD: /usr/sbin/rsyslogd
+root       CPU: 0.0%  MEM: 0.0%  CMD: login
+
+Report generated successfully.
