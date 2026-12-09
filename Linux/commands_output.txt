@@ -1,0 +1,55 @@
+=== ls -la ~ ===
+total 48
+drwxr-x--- 6 prashant prashant 4096 Dec  9 12:46 .
+drwxr-xr-x 3 root     root     4096 Dec  9 12:26 ..
+-rw-r--r-- 1 prashant prashant  220 Dec  9 12:26 .bash_logout
+-rw-r--r-- 1 prashant prashant 3771 Dec  9 12:26 .bashrc
+drwxr-x--- 4 prashant prashant 4096 Dec  9 12:28 .cache
+drwxr-x--- 3 prashant prashant 4096 Dec  9 12:28 .config
+-rw-r--r-- 1 prashant prashant   94 Dec  9 12:42 .gitconfig
+-rw------- 1 prashant prashant   20 Dec  9 12:43 .lesshst
+-rw-rw-r-- 1 prashant prashant    0 Dec  9 12:28 .motd_shown
+-rw-r--r-- 1 prashant prashant  807 Dec  9 12:26 .profile
+drwxr-xr-x 8 prashant prashant 4096 Dec  9 12:46 DeveloperPortfolio
+-rw-r--r-- 1 prashant prashant 3854 Dec  9 12:46 SETUP_GUIDE.md
+drwxr-xr-x 2 prashant prashant 4096 Dec  9 12:46 _helpers
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24728 15736 ?        Ss   12:25   0:00 /sbin/init
+root           2  0.0  0.0   3180  2204 hvc0     Sl+  12:25   0:00 /init
+root           8  0.0  0.0   3212  2140 hvc0     Sl+  12:25   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          58  0.0  0.1  50460 17000 ?        S<s  12:25   0:00 /usr/lib/systemd/systemd-journald
+systemd+      95  0.0  0.1  22416 14440 ?        Ss   12:25   0:00 /usr/lib/systemd/systemd-resolved
+root         105  0.0  0.1  35368 12540 ?        Ss   12:25   0:00 /usr/lib/systemd/systemd-udevd
+root         127  0.0  0.0   2888  2016 ?        Ss   12:25   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         128  0.0  0.0   4472  3124 ?        Ss   12:25   0:00 /usr/sbin/cron -f -P
+message+     129  0.0  0.0   8840  5384 ?        Ss   12:25   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.7G     0  5.7G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+none            5.7G  4.0K  5.7G   1% /mnt/wsl
+drivers         396G  183G  213G  47% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            5.7G   36K  5.7G   1% /mnt/wslg
+none            5.7G     0  5.7G   0% /usr/lib/wsl/lib
+rootfs          5.7G  2.8M  5.7G   1% /init
+none            5.7G  556K  5.7G   1% /run
+none            5.7G     0  5.7G   0% /run/lock
+none            5.7G     0  5.7G   0% /run/shm
+none            5.7G  104K  5.7G   1% /mnt/wslg/versions.txt
+none            5.7G  104K  5.7G   1% /mnt/wslg/doc
+C:\             396G  183G  213G  47% /mnt/c
+D:\             279G  157M  279G   1% /mnt/d
+E:\             279G  103M  279G   1% /mnt/e
+tmpfs           5.7G     0  5.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       658Mi        10Gi       3.5Mi       254Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
