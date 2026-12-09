@@ -13,6 +13,6 @@
 # Semester 3 onwards
 **Chosen track:**  Data Science
 
-- **Semester 3:*Data Science* 
+- **Semester 3:**Data Science
 - **Semester 4:** 
 - **Later:**  capstone, placements
